@@ -1,0 +1,10 @@
+project_id = "qtntqnlxbfpujysmrsay"
+
+[functions.ocr-meter-reading]
+verify_jwt = false
+
+[functions.analyze-consumption]
+verify_jwt = true
+
+[functions.import-owners-vehicles]
+verify_jwt = false
